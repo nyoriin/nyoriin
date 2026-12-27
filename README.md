@@ -14,7 +14,7 @@
 
 <p align="center">
 <div class="links">
-  <p align="center">  <a href="https://guns.lol/cutiies">guns</a>ㅤ♡ㅤ
+  <p align="center">  wipㅤ♡ㅤ
     <a href="https://ilycdie.atabook.org/">積book</a>
 </div>
 <p align="center">
