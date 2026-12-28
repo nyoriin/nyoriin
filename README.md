@@ -15,7 +15,7 @@
 <p align="center">
 <div class="links">
   <p align="center">  wipㅤ♡ㅤ
-    <a href="https://ilycdie.atabook.org/">積book</a>
+    <a href="https://nyaniie.atabook.org/">積book</a>
 </div>
 <p align="center">
 
