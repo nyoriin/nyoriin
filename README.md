@@ -20,4 +20,7 @@
 </div>
 <p align="center">
 
+  <p align="center">
+  ( ˘ ³˘)@nyoriin ♡ 
+
 ㅤㅤㅤ
